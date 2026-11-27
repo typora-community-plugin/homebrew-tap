@@ -16,5 +16,10 @@ jobs:
       - name: brew style
         run: brew style Formula/
 
+      - name: Tap this checkout
+        run: |
+          brew tap typora-community-plugin/tap "file://$GITHUB_WORKSPACE"
+          brew trust --tap typora-community-plugin/tap
+
       - name: brew audit
-        run: brew audit --strict --online --formula Formula/typora-helper.rb
+        run: brew audit --strict --online typora-community-plugin/tap/typora-helper
