@@ -1,7 +1,6 @@
 class TyporaHelper < Formula
   desc "Local filesystem helper for typora-community-plugin (macOS)"
   homepage "https://github.com/typora-community-plugin/typora-macos-helper"
-  version "0.1.0"
   license "MIT"
 
   if Hardware::CPU.arm?
