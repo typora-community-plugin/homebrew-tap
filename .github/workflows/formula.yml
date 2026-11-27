@@ -1,0 +1,20 @@
+name: Formula
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  style:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: brew style
+        run: brew style Formula/
+
+      - name: brew audit
+        run: brew audit --strict --online --formula Formula/typora-helper.rb
