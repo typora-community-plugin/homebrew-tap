@@ -12,7 +12,7 @@ class TyporaHelper < Formula
     sha256 "d1e40ff4434c7046acf83c517d320054925d871aa9963b98d16d544f91d3f796"
   end
 
-  depends_on :macos => :ventura
+  depends_on macos: :ventura
 
   def install
     bin.install "typora-helper"
